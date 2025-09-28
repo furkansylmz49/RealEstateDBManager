@@ -1,0 +1,16 @@
+# Python cache ve temp dosyaları
+__pycache__
+
+# Python cache ve derleme dosyaları
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# PyCharm dosyaları
+.idea/
+*.iml
+*.iws
+.DS_Store
+
+.env
