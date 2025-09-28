@@ -94,8 +94,8 @@ python main.py
 
 ### PHPMyAdmin Görseli
 
-![Veritabanı Görseli](/Users/furkansoylemez/Desktop/Ekran Resmi 2025-09-28 19.43.08.png
-)  
+![Uploading Ekran Resmi 2025-09-28 19.43.08.png…]()
+
 
 ---
 
